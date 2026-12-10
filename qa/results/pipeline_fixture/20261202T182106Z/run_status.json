@@ -1,0 +1,60 @@
+{
+  "input": "qa/results/pipeline_fixture/SYNTHETIC_TEST_ONLY.csv",
+  "input_md5": "44b3dcd78bc8b55fe39cbbe94852e568",
+  "runtime": "R version 4.6.2 (2026-10-29 ucrt)",
+  "wild_bootstrap_draws": 199,
+  "bank_quarters": 300,
+  "banks": 15,
+  "models": {
+    "H2_demand": {
+      "model": "H2_demand",
+      "complete_rows": 240,
+      "banks": 15,
+      "periods": 16,
+      "minimum_rows": 150,
+      "minimum_banks": 12,
+      "exposure_varies": true,
+      "required_regimes_present": true,
+      "executed": true,
+      "reason": "FE_and_wildbootstrap_completed_associational_only"
+    },
+    "secondary_casa": {
+      "model": "secondary_casa",
+      "complete_rows": 240,
+      "banks": 15,
+      "periods": 16,
+      "minimum_rows": 150,
+      "minimum_banks": 12,
+      "exposure_varies": true,
+      "required_regimes_present": true,
+      "executed": true,
+      "reason": "FE_and_wildbootstrap_completed_associational_only"
+    },
+    "H1_customer_cost": {
+      "model": "H1_customer_cost",
+      "complete_rows": 160,
+      "banks": 10,
+      "periods": 16,
+      "minimum_rows": 100,
+      "minimum_banks": 10,
+      "exposure_varies": true,
+      "required_regimes_present": true,
+      "executed": true,
+      "reason": "FE_and_wildbootstrap_completed_associational_only"
+    },
+    "H1_all_deposit": {
+      "model": "H1_all_deposit",
+      "complete_rows": 80,
+      "banks": 5,
+      "periods": 16,
+      "minimum_rows": 100,
+      "minimum_banks": 10,
+      "exposure_varies": true,
+      "required_regimes_present": true,
+      "executed": false,
+      "reason": "insufficient_comparable_complete_sample"
+    }
+  },
+  "decomposition": "not_estimated_requires_verified_realized_bucket_rates",
+  "inference_limit": "Observational associations; concurrent SCB, bond-market and depositor-composition confounding remain."
+}

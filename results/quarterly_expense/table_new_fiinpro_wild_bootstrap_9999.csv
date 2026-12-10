@@ -1,0 +1,17 @@
+model,outcome_category,term,p_value,draws,weights,null_imposed
+BASE_cof_ttm,Comparative TTM proxy (NOT customer-only rate),exp_tight,0.318031803180318,9999,Webb six-point,TRUE
+BASE_cof_ttm,Comparative TTM proxy (NOT customer-only rate),exp_ease,0.511351135113511,9999,Webb six-point,TRUE
+NEW_log_exp_alldep,"Quarterly reported deposit-interest expense amount (log, volume-controlled)",exp_tight,0.0821082108210821,9999,Webb six-point,TRUE
+NEW_log_exp_alldep,"Quarterly reported deposit-interest expense amount (log, volume-controlled)",exp_ease,0.0332033203320332,9999,Webb six-point,TRUE
+NEW_log_exp_custdep,"Quarterly reported deposit-interest expense amount (log, customer-deposit controlled)",exp_tight,0.0283028302830283,9999,Webb six-point,TRUE
+NEW_log_exp_custdep,"Quarterly reported deposit-interest expense amount (log, customer-deposit controlled)",exp_ease,0.0054005400540054,9999,Webb six-point,TRUE
+NEW_exp_assets_burden,Quarterly deposit-interest expense / average assets accounting burden (% ann.),exp_tight,0.0476047604760476,9999,Webb six-point,TRUE
+NEW_exp_assets_burden,Quarterly deposit-interest expense / average assets accounting burden (% ann.),exp_ease,0.875387538753875,9999,Webb six-point,TRUE
+NEW_log_exp_alldep_no_shb_reclass,Expense amount (excl. SHB 2021-2023 NB153 reclass),exp_tight,0.0772077207720772,9999,Webb six-point,TRUE
+NEW_log_exp_alldep_no_shb_reclass,Expense amount (excl. SHB 2021-2023 NB153 reclass),exp_ease,0.032003200320032,9999,Webb six-point,TRUE
+NEW_exp_assets_burden_no_shb_reclass,Expense/assets burden (excl. SHB 2021-2023 NB153 reclass),exp_tight,0.102810281028103,9999,Webb six-point,TRUE
+NEW_exp_assets_burden_no_shb_reclass,Expense/assets burden (excl. SHB 2021-2023 NB153 reclass),exp_ease,0.641964196419642,9999,Webb six-point,TRUE
+NEW_log_exp_alldep_no_8exc,Expense amount (excl. all 8 Q-sum vs FY exception bank-years),exp_tight,0.0518051805180518,9999,Webb six-point,TRUE
+NEW_log_exp_alldep_no_8exc,Expense amount (excl. all 8 Q-sum vs FY exception bank-years),exp_ease,0.0174017401740174,9999,Webb six-point,TRUE
+NEW_exp_assets_burden_no_8exc,Expense/assets burden (excl. all 8 Q-sum vs FY exception bank-years),exp_tight,0.123212321232123,9999,Webb six-point,TRUE
+NEW_exp_assets_burden_no_8exc,Expense/assets burden (excl. all 8 Q-sum vs FY exception bank-years),exp_ease,0.545354535453545,9999,Webb six-point,TRUE

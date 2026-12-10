@@ -1,0 +1,138 @@
+{
+  "input": "qa/results/pipeline_fixture/SYNTHETIC_TEST_ONLY.csv",
+  "input_md5": "c13d70e80c0f79eefb38ded6265b561f",
+  "runtime": "R version 4.6.2 (2026-10-29 ucrt)",
+  "wild_bootstrap_draws": 199,
+  "bank_quarters": 400,
+  "banks": 20,
+  "models": {
+    "H2_demand": {
+      "model": "H2_demand",
+      "complete_rows": 320,
+      "banks": 20,
+      "periods": 16,
+      "minimum_rows": 150,
+      "minimum_banks": 12,
+      "exposure_varies": true,
+      "required_regimes_present": true,
+      "executed": true,
+      "reason": "FE_and_wildbootstrap_completed_associational_only"
+    },
+    "secondary_casa": {
+      "model": "secondary_casa",
+      "complete_rows": 320,
+      "banks": 20,
+      "periods": 16,
+      "minimum_rows": 150,
+      "minimum_banks": 12,
+      "exposure_varies": true,
+      "required_regimes_present": true,
+      "executed": true,
+      "reason": "FE_and_wildbootstrap_completed_associational_only"
+    },
+    "H1_customer_cost": {
+      "model": "H1_customer_cost",
+      "complete_rows": 160,
+      "banks": 10,
+      "periods": 16,
+      "minimum_rows": 100,
+      "minimum_banks": 10,
+      "exposure_varies": true,
+      "required_regimes_present": true,
+      "executed": true,
+      "reason": "FE_and_wildbootstrap_completed_associational_only"
+    },
+    "H1_all_deposit": {
+      "model": "H1_all_deposit",
+      "complete_rows": 160,
+      "banks": 10,
+      "periods": 16,
+      "minimum_rows": 100,
+      "minimum_banks": 10,
+      "exposure_varies": true,
+      "required_regimes_present": true,
+      "executed": true,
+      "reason": "FE_and_wildbootstrap_completed_associational_only"
+    },
+    "H2_balanced": {
+      "model": "H2_balanced",
+      "complete_rows": 320,
+      "banks": 20,
+      "periods": 16,
+      "minimum_rows": 150,
+      "minimum_banks": 12,
+      "exposure_varies": true,
+      "required_regimes_present": true,
+      "executed": true,
+      "reason": "FE_and_wildbootstrap_completed_associational_only"
+    },
+    "H2_yoy": {
+      "model": "H2_yoy",
+      "complete_rows": 320,
+      "banks": 20,
+      "periods": 16,
+      "minimum_rows": 100,
+      "minimum_banks": 10,
+      "exposure_varies": true,
+      "required_regimes_present": true,
+      "executed": true,
+      "reason": "FE_and_wildbootstrap_completed_associational_only"
+    },
+    "secondary_yoy_casa": {
+      "model": "secondary_yoy_casa",
+      "complete_rows": 320,
+      "banks": 20,
+      "periods": 16,
+      "minimum_rows": 100,
+      "minimum_banks": 10,
+      "exposure_varies": true,
+      "required_regimes_present": true,
+      "executed": true,
+      "reason": "FE_and_wildbootstrap_completed_associational_only"
+    },
+    "H2_exposure2021": {
+      "model": "H2_exposure2021",
+      "complete_rows": 320,
+      "banks": 20,
+      "periods": 16,
+      "minimum_rows": 100,
+      "minimum_banks": 10,
+      "exposure_varies": true,
+      "required_regimes_present": true,
+      "executed": true,
+      "reason": "FE_and_wildbootstrap_completed_associational_only"
+    },
+    "H2_narrow_window": {
+      "model": "H2_narrow_window",
+      "complete_rows": 320,
+      "banks": 20,
+      "periods": 16,
+      "minimum_rows": 100,
+      "minimum_banks": 10,
+      "exposure_varies": true,
+      "required_regimes_present": true,
+      "executed": true,
+      "reason": "FE_and_wildbootstrap_completed_associational_only"
+    },
+    "H2_placebo": {
+      "model": "H2_placebo",
+      "complete_rows": 120,
+      "banks": 20,
+      "periods": 6,
+      "minimum_rows": 100,
+      "minimum_banks": 10,
+      "exposure_varies": true,
+      "required_regimes_present": true,
+      "executed": true,
+      "reason": "FE_and_wildbootstrap_completed_associational_only"
+    },
+    "H2_event_study": {
+      "executed": true,
+      "complete_rows": 320,
+      "banks": 20,
+      "reason": "clustered_event_study_and_joint_pretrend_Wald_completed; no joint wild-bootstrap test"
+    }
+  },
+  "decomposition": "not_estimated_requires_verified_realized_bucket_rates",
+  "inference_limit": "Observational associations; concurrent SCB, bond-market and depositor-composition confounding remain."
+}

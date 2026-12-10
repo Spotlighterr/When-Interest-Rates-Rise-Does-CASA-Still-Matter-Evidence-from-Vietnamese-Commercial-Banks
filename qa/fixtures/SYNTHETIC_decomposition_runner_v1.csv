@@ -1,0 +1,5 @@
+bank,bank_code,year,quarter,demand_rate_avg_pct,other_customer_rate_avg_pct,avg_demand_deposits_mn,avg_other_customer_deposits_mn,rate_measure_type,rate_period_basis,balance_average_basis,deposit_expense_scope,rate_source_evidence,balance_source_evidence
+SYNTHETIC_A,SYNTHETIC_A,2022,2,0.2,4,40,60,quarterly_realized_avg,quarter,reported_period_average,customer_only,SYNTHETIC_TEST_ONLY,SYNTHETIC_TEST_ONLY
+SYNTHETIC_A,SYNTHETIC_A,2022,3,0.3,6,30,70,quarterly_realized_avg,quarter,reported_period_average,customer_only,SYNTHETIC_TEST_ONLY,SYNTHETIC_TEST_ONLY
+SYNTHETIC_B,SYNTHETIC_B,2022,2,0.2,4,40,60,quarterly_realized_avg,quarter,reported_period_average,customer_only,SYNTHETIC_TEST_ONLY,SYNTHETIC_TEST_ONLY
+SYNTHETIC_B,SYNTHETIC_B,2022,3,0.3,6,30,70,quarterly_realized_avg,quarter,reported_period_average,customer_only,SYNTHETIC_TEST_ONLY,SYNTHETIC_TEST_ONLY

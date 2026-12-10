@@ -1,0 +1,130 @@
+[
+  {
+    "title": "When Interest Rates Rise, Does CASA Still Matter?",
+    "kind": "cover",
+    "seconds": 30,
+    "notes": "OPENING - 30 seconds\nGood morning. My name is Vu Duc Huy. This study asks whether Vietnamese commercial banks with more CASA before the 2022 interest-rate increases retained a funding-cost advantage and more non-term deposits. I use twenty banks and quarterly observations from 2021 to 2024. The central distinction is between having a lower funding-cost level and experiencing a smaller increase when rates rise.\nTRANSITION: I will start with the question and the main answer.",
+    "number": 1,
+    "notes_language": "English"
+  },
+  {
+    "title": "A lower cost level does not establish stronger protection",
+    "kind": "summary",
+    "seconds": 45,
+    "notes": "MAIN MESSAGE - 45 seconds\nThe paper provides a measurement-aware answer. Higher-CASA banks have lower average funding-cost levels in the descriptive data. However, the main regressions do not establish that their costs rose less or that their non-term balances were retained more strongly. The additional quarterly expense data also give different answers when I change the accounting measure. This is why the conclusion is cautious: the evidence describes associations, rather than a causal effect of CASA or monetary policy.\nEMPHASIS: Lower levels and smaller changes are different claims.\nTRANSITION: The motivation comes from the deposit-franchise literature.",
+    "number": 2,
+    "notes_language": "English"
+  },
+  {
+    "title": "From deposit-franchise theory to a Vietnamese bank panel",
+    "kind": "literature",
+    "seconds": 50,
+    "notes": "LITERATURE AND GAP - 50 seconds\nDrechsler, Savov, Schnabl and Wang connect the value of cheap deposit relationships with the risk of deposit departures. Earlier deposits-channel research explains why deposit rates and quantities may adjust differently when market rates change. My contribution is narrower than the foundation paper. I examine bank-quarter accounting evidence in Vietnam, using pre-event CASA exposure and both cost and quantity outcomes. I do not estimate a structural franchise value, depositor-level switching, or insured-versus-uninsured run risk. This boundary matters when comparing the results with the original paper.\nTRANSITION: These ideas lead to two directional hypotheses.",
+    "number": 3,
+    "notes_language": "English"
+  },
+  {
+    "title": "Two directional hypotheses link funding costs and balances",
+    "kind": "hypotheses",
+    "seconds": 50,
+    "notes": "HYPOTHESES - 50 seconds\nCASA refers to current and savings accounts, although the operational non-term measures in these data are not uniformly savings-inclusive. Economically, a larger base of low-paid transactional deposits can lower the average cost of funding. H1 predicts that greater initial CASA is associated with a smaller subsequent cost increase, so the cost interaction should be negative. H2 predicts a smaller decline or stronger growth in non-term balances, so the log-balance interaction should be positive. These are separate predictions. A falling CASA ratio alone cannot prove that deposits left the bank.\nTRANSITION: I next describe the sample supporting these tests.",
+    "number": 4,
+    "notes_language": "English"
+  },
+  {
+    "title": "Twenty banks contribute 320 quarterly observations",
+    "kind": "sample",
+    "seconds": 50,
+    "notes": "SAMPLE AND DATA - 50 seconds\nThe estimation panel contains twenty commercial banks with branch operations, observed for sixteen quarters from 2021Q1 through 2024Q4. This gives three hundred and twenty bank-quarter observations. The collection inventory was broader, but VietABank did not meet the prespecified baseline-coverage rule. Agribank was excluded by the researcher's sample decision. Initial exposure is calculated from observed 2020 CASA ratios, requiring at least three valid quarters. FiinPro workbooks provide the main panel, and published statements support source and accounting checks. The number of audited workbook cells is not the regression sample size.\nTRANSITION: The most important data issue is what each variable actually measures.",
+    "number": 5,
+    "notes_language": "English"
+  },
+  {
+    "title": "Four measures answer different accounting questions",
+    "kind": "measurement",
+    "seconds": 60,
+    "notes": "MEASUREMENT - 60 seconds\nThe main cost variable is a provider-reported trailing-twelve-month average funding-cost proxy. Its coverage is broader than customer deposits, so I do not call it a customer-only quarterly deposit rate. The quantity outcome is the log of reported non-term customer deposits. The operational definition may differ across banks, particularly for non-term savings. The new quarterly NB151 series supplies deposit-interest expense amounts. Expense counterparty scope remains unresolved for nineteen banks. Finally, expense divided by average assets is an annualized accounting burden. Changing the denominator changes the economic question; it does not create an observed deposit price.\nTRANSITION: The timing definitions also need to be interpreted carefully.",
+    "number": 6,
+    "notes_language": "English"
+  },
+  {
+    "title": "The episode includes tightening and early adjustment",
+    "kind": "timeline",
+    "seconds": 50,
+    "notes": "EVENT WINDOWS - 50 seconds\nThere are three comparison windows. The reference window is 2021Q1 to 2022Q2. The episode window is 2022Q3 to 2023Q2, and the later window is 2023Q3 to 2024Q4. The State Bank increased policy rates in late September and again in October 2022. Rate cuts then began in March 2023. Therefore, the episode is not a period of uninterrupted tightening. It includes the initial shock and subsequent adjustment. I use these as operational accounting windows rather than clean policy experiments.\nTRANSITION: The model compares exposure-related changes across these windows.",
+    "number": 7,
+    "notes_language": "English"
+  },
+  {
+    "title": "The model compares changes per ten percentage points of initial CASA",
+    "kind": "model",
+    "seconds": 65,
+    "notes": "MODEL AND INFERENCE - 65 seconds\nExposure is the average reported CASA ratio in 2020, expressed in units of ten percentage points. Bank fixed effects absorb persistent differences in levels, and quarter fixed effects absorb shocks common to all banks. The two interaction coefficients describe exposure-related changes in the episode and later windows relative to the reference window. The baseline does not estimate a common aggregate policy effect because quarter effects absorb the shared time variation. I cluster inference by bank. With only twenty clusters, I also report null-imposed wild-cluster bootstrap p-values using Webb weights and nine thousand nine hundred and ninety-nine draws. These methods improve inference, but they cannot repair confounding or failed pretrends.\nTRANSITION: First, consider the descriptive cost levels.",
+    "number": 8,
+    "notes_language": "English"
+  },
+  {
+    "title": "The descriptive CASA advantage is visible in cost levels",
+    "kind": "levels",
+    "seconds": 50,
+    "notes": "DESCRIPTIVE COST LEVELS - 50 seconds\nThis chart divides banks once at the median of their 2020 CASA exposure, producing ten higher- and ten lower-exposure banks. In the reference window, the mean TTM cost proxy is about 3.318 percent for the higher-CASA group and 4.763 percent for the lower-CASA group. Both groups then experience higher costs. Their increases are about 0.344 and 0.236 percentage points in the episode window. The higher-CASA group still has a lower level, but that does not mean its increase is smaller. The chart is descriptive; the regression uses continuous exposure.\nTRANSITION: The main estimates make that distinction explicit.",
+    "number": 9,
+    "notes_language": "English"
+  },
+  {
+    "title": "Main estimates do not establish funding or retention protection",
+    "kind": "main_results",
+    "seconds": 75,
+    "notes": "MAIN RESULTS - 75 seconds\nFor H1, the episode interaction is positive 0.0881 percentage points per ten-percentage-point difference in baseline CASA. The wild-bootstrap p-value is 0.318. Its sign is opposite to H1's negative prediction, but the estimate is imprecise. I therefore do not claim a statistically established positive cost penalty, and I do not claim a protective effect. For H2, the coefficient is positive 0.0250 log points, which corresponds to approximately 2.53 percent. Its wild-bootstrap p-value is 0.424. The sign is consistent with stronger balances, but the evidence is insufficient to establish that relationship. Insignificance does not prove that the true effects are exactly zero.\nTRANSITION: The CASA-share result answers a different question.",
+    "number": 10,
+    "notes_language": "English"
+  },
+  {
+    "title": "A falling CASA share is not the same as a deposit outflow",
+    "kind": "ratio",
+    "seconds": 45,
+    "notes": "RATIO VERSUS QUANTITY - 45 seconds\nThe secondary CASA-share interaction is negative 1.364 percentage points in the episode window, with a wild-bootstrap p-value of 0.057. The later interaction is also negative. I treat this evidence as exploratory. The ratio can fall because term deposits grow more quickly, even if non-term balances increase. Reported CASA definitions also vary. Consequently, the ratio result cannot substitute for the absolute balance test, and it cannot identify how much of a cost change comes from composition rather than repricing within deposit categories.\nTRANSITION: Quarterly expense information adds useful evidence, but the measurement distinction remains.",
+    "number": 11,
+    "notes_language": "English"
+  },
+  {
+    "title": "Quarterly expense results depend on the accounting measure",
+    "kind": "quarterly",
+    "seconds": 75,
+    "notes": "QUARTERLY EXTENSION - 75 seconds\nThe new exports provide three hundred and twenty positive quarterly expense observations. Controlling for average customer plus interbank deposits, the log-expense interaction is positive 0.0660, with a wild-bootstrap p-value of 0.082. This is about 6.82 percent as a conditional expense association. In contrast, the annualized expense-to-assets interaction is negative 0.1075 percentage points, with a wild-bootstrap p-value of 0.048. That negative estimate loses significance when I exclude eight bank-years with quarterly-sum versus annual discrepancies: it becomes about negative 0.0779, with p equal to 0.123. These outcomes are not interchangeable deposit rates. Contemporary volume controls also make the estimates conditional associations rather than total causal effects.\nTRANSITION: Pre-event diagnostics are an additional reason for caution.",
+    "number": 12,
+    "notes_language": "English"
+  },
+  {
+    "title": "Cost differences already existed before the episode",
+    "kind": "diagnostics",
+    "seconds": 75,
+    "notes": "PRE-EVENT DIAGNOSTICS - 75 seconds\nThe event-study plot compares each quarter with 2022Q2. The confidence intervals shown here use conventional bank-clustered inference. For the TTM cost outcome, the joint test of five pre-event interactions gives a p-value of 0.0078. A pre-period placebo with an artificial break also rejects zero, with p equal to 0.0275. This means exposure-related cost dynamics were already present before the actual episode. The quarterly log-expense and burden specifications also show pretrend problems. For log balances, the pretrend p-value is 0.160, but failure to reject is not proof of parallel trends. These diagnostics prevent a causal interpretation of the cost interaction.\nTRANSITION: I also check how sensitive the results are to alternative specifications and accounting scope.",
+    "number": 13,
+    "notes_language": "English"
+  },
+  {
+    "title": "Sensitivity checks qualify the result; STB illustrates scope matching",
+    "kind": "robustness",
+    "seconds": 60,
+    "notes": "ROBUSTNESS AND ACCOUNTING EXAMPLE - 60 seconds\nThe paper considers alternative 2021 exposure, year-on-year transformations, lagged controls, leave-one-bank-out estimates, definition-sensitive exclusions, and reconciliation exclusions. The baseline conclusion remains that robust protection is not established; the additional cost results depend on the chosen measure and sample. The Sacombank illustration matches all-deposit expense with customer plus interbank deposit balances over half-years. Its annualized accounting costs rise from about 3.6031 percent in 2022H1 to 6.3710 percent in 2023H1, then fall to 3.7675 percent in 2024H2. This is a single-bank accounting illustration, not a customer-only rate or a twenty-bank causal result.\nTRANSITION: I will finish by stating what remains unidentified.",
+    "number": 14,
+    "notes_language": "English"
+  },
+  {
+    "title": "The missing mechanism requires more specific data",
+    "kind": "limits",
+    "seconds": 60,
+    "notes": "LIMITATIONS AND NEXT DATA - 60 seconds\nThree limits are central. First, non-term definitions and deposit-expense scope are not fully comparable across banks. Second, the small bank sample, pre-event dynamics, the SCB episode and corporate-bond stress limit causal identification. Third, the proposed composition-versus-repricing decomposition requires realized rates for non-term and other deposits, together with compatible average balances. Those inputs are not available across the panel. Comparable corporate-deposit shares are also missing. More observations alone would not solve an unclear numerator or supply missing category prices. The conclusion states that these design requirements remain unmet.\nTRANSITION: Here is the final answer to the research question.",
+    "number": 15,
+    "notes_language": "English"
+  },
+  {
+    "title": "CASA's level advantage is visible; resilience is not robustly established",
+    "kind": "conclusion",
+    "seconds": 60,
+    "notes": "CONCLUSION - 60 seconds\nMy final answer has three parts. Higher initial CASA is associated with lower funding-cost levels in the descriptive data. The main bank-quarter regressions do not establish a smaller cost increase or stronger balance retention during the episode. The quarterly extension shows that conclusions depend on accounting scope, normalization and reconciliation choices. The paper therefore contributes a documented comparison of observable bank funding indicators, while remaining explicit about what those indicators cannot identify. I would strengthen the study with comparable deposit-category rates, average balances and depositor-composition data, together with a stronger identification strategy. Thank you. I am happy to discuss the measurement definitions, the pretrend evidence, or the numerical interpretation.\nFINAL REMINDER: Do not describe the findings as proof that CASA has no value.",
+    "number": 16,
+    "notes_language": "English"
+  }
+]

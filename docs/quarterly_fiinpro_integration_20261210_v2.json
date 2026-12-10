@@ -1,0 +1,189 @@
+{
+  "directory": "outputs/submission/agy_new_fiinpro_20261208",
+  "execution_evidence": "outputs/submission/agy_new_fiinpro_20261208/r_new_fiinpro_exit.json",
+  "abstract": "This study examines whether Vietnamese commercial banks with higher pre-tightening CASA retained a funding-cost advantage and non-term deposits during the 2022 rate increases. A balanced panel covers 20 banks and 320 quarterly observations during 2021-2024, with fixed 2020 exposure. Bank and quarter fixed-effects models combine a broad provider TTM funding-cost proxy, newly collected quarterly deposit-interest expenses, and reported non-term balances. For ten-percentage-point greater initial CASA, tightening interactions are +0.088 percentage points for TTM cost and+0.025 log points for balances, with wild-cluster bootstrap p-values of 0.318 and0.424. Quarterly expense conditional on average customer and interbank deposits has a positive interaction of +0.066 log points (p=0.082). An expense-to-assets measure instead gives -0.108 annualized percentage points (p=0.048), but loses statistical significance after reconciliation exclusions and fails pre-event diagnostics. Inference therefore depends on the accounting measure; quarterly amounts and asset-normalized burden are not customer-only deposit rates. Higher-CASA banks retain lower average funding-cost levels, but the evidence does not establish robust protection against cost increases or stronger balance retention. Differential pretrends and concurrent banking shocks prevent causal interpretation. Unresolved expense scopes and unobserved realized category rates leave composition versus repricing unidentified.",
+  "section_paragraphs": {
+    "1.": [
+      "Quarterly deposit-interest expense data extend the cost analysis. Conditional expense amounts and expense-to-assets burden produce different signs, and the negative burden result is sensitive to reconciliation exclusions and pre-event diagnostics. This extension makes the distinction between cheaper funding levels and resilience to tightening more explicit."
+    ],
+    "3.": [
+      "A second export obtained on 8 December 2026 supplies positive quarterly deposit-interest expense(NB151) for all 320 main observations and five customer-deposit components. Two files contain an identical expense sheet, which is used once. All 6,600 selected workbook cells retain file hashes and sheet/cell coordinates. Four-quarter expense totals agree with annual values within 2 VND million in 72 of 80 bank-years; eight cases are flagged rather than adjusted to force agreement. Component offsets suggest reporting or classification differences, but the arithmetic does not establish each discrepancy's precise cause. Source notes support an all-deposit accounting match for STB; rate fields for the other nineteen banks remain missing."
+    ],
+    "4.": [
+      "The quarterly extension estimates log reported deposit-interest expense with log endpoint-average customer plus interbank deposits as a volume control; customer deposits alone provide an alternative control. A separate accounting-burden outcome equals 400 times quarterly NB151 divided by endpoint-average total assets. The factor 400 annualizes a quarterly ratio in percent. Neither outcome is labelled a customer-only deposit rate. Contemporaneous volume controls condition on funding quantities that may respond to the same shocks, so coefficients remain conditional associations. The documented COF methodology covers broader interest-bearing liabilities and uses annual or four-quarter totals (FiinGroup, n.d.)."
+    ],
+    "6.": [
+      "The new quarterly analysis also uses alternative 2021 exposure, a fixed 2020 reported-line NB121/BS178 exposure, balance-sheet controls, exclusions of definition-sensitive banks and flagged bank-years, and twenty leave-one-bank-out runs per outcome. Log-expense tightening coefficients remain positive across the leave-one-out fits (0.0260-0.0792). The negative burden estimate loses conventional significance with balance-sheet controls (p=0.1561) and wild-bootstrap significance after reconciliation exclusions. Complete results are retained alongside the main tables."
+    ],
+    "7.": [
+      "The quarterly results qualify the TTM comparison through measurement sensitivity. Lower expenditure relative to assets is not the same as a smaller increase in a matched deposit rate: the funding-to-asset ratio and liability mix also enter the comparison. Positive conditional expense changes and fragile negative burden changes therefore do not jointly identify a repricing advantage. Observed component balances improve transparency, while the 289 reported zero savings-component cells are not treated as proof that non-term savings are absent."
+    ]
+  },
+  "paragraph_replacements": {
+    "The available data also place a substantive boundary around the question. The main cost outcome is FiinPro's provider-calculated average funding-cost measure on a trailing-twelve-month basis, rather than a realized quarterly interest rate paid exclusively on customer deposits. The main quantity outcome is the provider-reported non-term customer-deposit balance, which does not uniformly reproduce the preferred concept of all customer non-term deposits, including separately identified non-term savings. These substitutions are disclosed throughout the paper. Financial-statement extracts provide accounting checks and a supplementary expense audit, but incomplete counterparty-scope verification prevents treating that audit as a complete customer-deposit-cost panel.": "The cost evidence has two layers: a provider-calculated TTM funding-cost comparator and newly collected quarterly reported deposit-interest expense. The quarterly extension conditions expense amounts on funding volumes and also examines an expense-to-assets burden. These measures do not establish realized customer-only deposit rates. The main quantity outcome remains the provider-reported non-term customer-deposit balance, which does not uniformly reproduce all non-term deposits including separately disclosed non-term savings. Definitions and source limits are retained throughout the analysis; the additional data expand the empirical evidence without supplying the missing realized category rates.",
+    "H1's predicted negative cost interaction is not supported, while H2's positive quantity estimate remains inconclusive. This is neither proof that deposit franchises have no value nor proof that high- and low-CASA banks respond identically. Secondary share results suggest composition changed, but their significance is sensitive to inference and they cannot identify repricing. Significant cost pretrends further prevent a causal policy interpretation. The study therefore documents a persistent level advantage alongside uncertain resilience during tightening, and shows why customer-only expense scopes, harmonized category balances and realized deposit rates are necessary for a stronger test of the mechanism.": "H1's predicted negative interaction is not supported by the baseline TTM comparator, while H2's positive quantity estimate remains inconclusive. New quarterly expense measures give different signs, and their pretrend and reconciliation sensitivities prevent a robust funding-protection conclusion. The negative expense-to-assets estimate cannot be equated with customer-only repricing. Secondary CASA-share results describe composition changes, but cannot identify the price contribution of those changes. Customer-only expense scopes, harmonized category balances and realized deposit rates remain necessary for the stronger mechanism test."
+  },
+  "results_section": {
+    "heading": "5.6. Quarterly deposit-interest expenses and accounting burden",
+    "paragraphs": [
+      "The additional quarterly data permit a test without the four-quarter overlap of the provider COF measure. Per ten-percentage-point higher baseline CASA, log reported deposit-interest expense conditional on average customer plus interbank deposits has a tightening interaction of +0.0660, or approximately 6.82%, with wild-bootstrap p=0.0821. The easing interaction is+0.0630, with p=0.0332. Using customer deposits alone as the volume control also yields a positive tightening interaction (+0.0739, p=0.0283). These are conditional expense associations; a volume control does not convert a generic expense numerator into a customer-only rate.",
+      "The asset-normalized burden gives a different result: its tightening interaction is -0.1075 annualized percentage points, with wild p=0.0476. This negative estimate is not robust to excluding the eight flagged bank-years: it becomes -0.0779, with p=0.1232. In that same 288-row sample, volume-controlled log expense remains positive (+0.0750, p=0.0518). The two outcomes measure expense changes relative to different bank-scale quantities; their signs cannot be treated as interchangeable estimates of a deposit price.",
+      "Pre-event diagnostics further constrain interpretation. The quarterly log-expense joint pretrend test has p=0.0267, although its pre-period placebo has p=0.6442. The burden measure has a joint pretrend p below 0.001 and a placebo p of 0.0164. Appendix C plots these patterns. The quarterly evidence adds information about timing and measurement sensitivity, but does not isolate a monetary-policy effect or identify within-category repricing."
+    ]
+  },
+  "table": {
+    "caption": "Table S2. Quarterly reported expense and asset-normalized burden",
+    "headers": [
+      "Outcome/specification",
+      "Tightening beta(SE)",
+      "Wild p",
+      "Easing beta(SE)",
+      "Wild p",
+      "N"
+    ],
+    "rows": [
+      [
+        "Log expense; deposit-base control",
+        "0.066 (0.032)",
+        "0.082",
+        "0.063 (0.024)",
+        "0.033",
+        "320"
+      ],
+      [
+        "Log expense; customer-base control",
+        "0.074 (0.031)",
+        "0.028",
+        "0.074 (0.018)",
+        "0.005",
+        "320"
+      ],
+      [
+        "Expense/assets burden (pp)",
+        "-0.108 (0.053)",
+        "0.048",
+        "0.010 (0.060)",
+        "0.875",
+        "320"
+      ],
+      [
+        "Log expense; omit 8 bank-years",
+        "0.075 (0.032)",
+        "0.052",
+        "0.072 (0.024)",
+        "0.017",
+        "288"
+      ],
+      [
+        "Burden; omit 8 bank-years",
+        "-0.078 (0.048)",
+        "0.123",
+        "0.043 (0.060)",
+        "0.545",
+        "288"
+      ]
+    ],
+    "note": "All specifications have 20 bank clusters. Exposure is per 10 percentage points of fixed 2020 reported CASA. Log-expense specifications control for log average customer+interbank deposits or customer deposits alone. Burden is annualized expense/average assets, in percentage points. Parentheses give bank-clustered SEs; wild p-values use9,999 null-imposed Webb draws. Omitting eight flagged bank-years leaves 288 observations. None is a customer-only deposit rate."
+  },
+  "appendix_audit_paragraph": "The new quarterly export and raw-cell audit are supplied separately from the original partial manual collection. The active normalized input is fiinpro_new_quarterly_analysis_panel_20261208_v2.csv; v1 is superseded. Preliminary aliases for NB124 and NB125 were corrected to margin and special-purpose deposits without changing the original cells. NB123 is total savings and is not added wholesale to CASA. Annual/quarter differences and their component offsets are preserved as flags; explanatory categories are arithmetic patterns, not proof of a particular audited accrual adjustment. VCB's 2022Q2/Q3 expense taxonomy remains unresolved for rate construction. STB's scope-supported quarterly accounting approximations use a customer+interbank deposit base and remain separate from customer-only or realized category rates.",
+  "ai_disclosure": "Antigravity CLI using Gemini 4 Neon (Medium) performed the new Excel intake, documentary scope screen, quarterly panel construction and R execution with 9,999 bootstrap draws. Codex integrated the results and independently checked 6,600 original workbook cells, corrected normalized field semantics, and checked six model coefficients using dummy-variable OLS. Frozen inputs, original exports, runtime logs and source-coordinate audits are included.",
+  "provider_reference": "FiinGroup. (2026). FiinPro-X Data Explorer corporate exports obtained 5 and 8 December 2026: reported deposit balances and components, interest expenses, CASA and average financial cost(TTM),2019-2024. Licensed data supplied by the researcher; original workbook cells and hashes retained in the replication materials.",
+  "references": [
+    "FiinGroup. (n.d.). Banking ratios: F5.73 Average Cost of Financing. FiinPro-X User Guide. https://docs.fiinpro.com/english/methodology/calculating-financial-ratios-for-fiinpro-x/banking-ratios"
+  ],
+  "replication_paragraph": "For the quarterly extension, run: Rscript code/R/09_new_fiinpro_quarterly_analysis_20261208.R 9999. Use the supplied normalized v2 data in data/processed/. Reference results, source-cell audits and actual runtime logs are in supplementary/agy_new_fiinpro_20261208/.",
+  "appendix_figure": {
+    "path": "outputs/submission/agy_new_fiinpro_20261208/fig_new_fiinpro_event_studies_and_trends.png",
+    "caption": "Figure 4. Quarterly expense-burden trends and event-study diagnostics. Panels A-B compare fixed high/low 2020 CASA groups. Panels C-D show interactions per 10 percentage points of exposure relative to 2022Q2, with 95% bank-clustered intervals. Expense/assets is an annualized accounting burden; log expense controls for average customer+interbank deposits. Differential pretrends prevent causal interpretation."
+  },
+  "r_script": "code/R/09_new_fiinpro_quarterly_analysis_20261208.R",
+  "package_files": [
+    "code/R/09_new_fiinpro_quarterly_analysis_20261208.R",
+    "code/audit_scope_and_exceptions_20261208.py",
+    "code/build_new_fiinpro_panel_20261208.py",
+    "code/check_remaining_3banks_and_savings_20261208.py",
+    "code/inspect_new_fiinpro_20261208.py",
+    "code/intake_new_fiinpro_20261208.py",
+    "code/resolve_20bank_scope_20261208.py",
+    "data/processed/STB_annual_all_deposit_cost_2020_2024_20261208_v1.csv",
+    "data/processed/STB_half_year_all_deposit_cost_2020_2024_20261208_v1.csv",
+    "data/processed/fiinpro_new_quarterly_analysis_panel_20261208_v2.csv",
+    "data/processed/fiinpro_new_quarterly_wide_20261208_v1.csv",
+    "data/processed/vendor/submission_20261207T165601055181Z/analysis_input.csv",
+    "data/raw/extracts/fiinpro_new_intake_20261208_v1.csv",
+    "outputs/submission/agy_new_fiinpro_20261208/r_new_fiinpro_exit.json",
+    "qa/verify_new_fiinpro_submission.py",
+    "outputs/drafts/2026-12-09_claude_revision_v4/quarterly_descriptive_statistics.csv",
+    "code/89_apply_claude_review_20261209.py",
+    "data/raw/literature/SBV_Annual_Report_2023_interest_rates_20261209.pdf",
+    "data/raw/literature/SBV_Annual_Report_2023_interest_rates_20261209.json",
+    "code/90_integrate_joint_reviews_20261209.py",
+    "data/raw/literature/DSSW_2026_author_proof.pdf",
+    "data/raw/literature/DSSW_2026_author_proof.json",
+    "data/raw/literature/VGP_SBV_hike_20220923_20261209.html",
+    "data/raw/literature/VGP_SBV_hike_20221025_20261209.html",
+    "data/raw/literature/VGP_SBV_hikes_source_record_20261209.json",
+    "code/91_apply_claude_final_polish_20261209.py",
+    "code/R/12_verify_pre_event_inference_20261209.R",
+    "outputs/drafts/2026-12-09_final_language_v1/baseline_pre_event_R_check.csv",
+    "outputs/drafts/2026-12-09_final_language_v1/R_pre_event_check_sessionInfo.txt",
+    "code/R/13_export_inference_evidence_20261210.R",
+    "code/92_verify_inference_evidence_20261210.py",
+    "code/93_finalize_review_evidence_20261210.py",
+    "outputs/submission/inference_evidence_20261210_v2/DOI_registry_metadata.csv",
+    "outputs/submission/inference_evidence_20261210_v2/execution_manifest.json",
+    "outputs/submission/inference_evidence_20261210_v2/inference_settings.json",
+    "outputs/submission/inference_evidence_20261210_v2/previous_ZIP_presence_proof.json",
+    "outputs/submission/inference_evidence_20261210_v2/R_inference_stderr.log",
+    "outputs/submission/inference_evidence_20261210_v2/R_inference_stdout.log",
+    "outputs/submission/inference_evidence_20261210_v2/R_sessionInfo.txt",
+    "outputs/submission/inference_evidence_20261210_v2/READ_ME_PVALUES.txt",
+    "outputs/submission/inference_evidence_20261210_v2/reference_URL_accessibility.csv",
+    "outputs/submission/inference_evidence_20261210_v2/VERIFY_THREE_PVALUES.csv",
+    "code/95_shorten_disclosure_20261210.py"
+  ],
+  "replication_outputs": [
+    "table_new_fiinpro_main_and_robustness.csv",
+    "table_new_fiinpro_wild_bootstrap_9999.csv",
+    "table_new_fiinpro_pretrend_tests.csv",
+    "table_new_fiinpro_event_study_coefficients.csv",
+    "table_new_fiinpro_loo_by_bank.csv",
+    "table_new_fiinpro_loo_summary.csv",
+    "table_stb_verified_quarterly_all_deposit_rate_2021_2024.csv"
+  ],
+  "excel_tables": [
+    {
+      "sheet": "Quarterly_estimates",
+      "path": "outputs/submission/agy_new_fiinpro_20261208/table_new_fiinpro_main_and_robustness.csv"
+    },
+    {
+      "sheet": "Quarterly_wild",
+      "path": "outputs/submission/agy_new_fiinpro_20261208/table_new_fiinpro_wild_bootstrap_9999.csv"
+    },
+    {
+      "sheet": "Expense_scope",
+      "path": "outputs/submission/agy_new_fiinpro_20261208/audit_20bank_expense_scope_and_savings.csv"
+    },
+    {
+      "sheet": "Quarter_year_checks",
+      "path": "outputs/submission/agy_new_fiinpro_20261208/audit_nb151_qsum_vs_fy.csv"
+    },
+    {
+      "sheet": "Quarterly_dictionary",
+      "path": "outputs/submission/agy_new_fiinpro_20261208/data_dictionary_all_56_fields.csv"
+    },
+    {
+      "sheet": "Quarterly_coverage",
+      "path": "outputs/submission/agy_new_fiinpro_20261208/coverage_all_56_fields.csv"
+    },
+    {
+      "sheet": "Quarterly_panel",
+      "path": "data/processed/fiinpro_new_quarterly_analysis_panel_20261208_v2.csv"
+    },
+    {
+      "sheet": "Quarterly_descriptive",
+      "path": "outputs/drafts/2026-12-09_claude_revision_v4/quarterly_descriptive_statistics.csv"
+    }
+  ],
+  "package_readme": "New FiinPro quarter-only NB151 contains 320 positive main-sample observations. For replication run: Rscript code/R/09_new_fiinpro_quarterly_analysis_20261208.R 9999. Active data: data/processed/fiinpro_new_quarterly_analysis_panel_20261208_v2.csv. This supersedes the preliminary panel v1, which is retained only in the working project. The analysis uses quarterly expense amounts with volume controls and an expense/average-assets burden. Scope-supported accounting rates are restricted to STB 2020-2024; other banks' rate fields stay missing. Eight quarter-sum/FY discrepancies are flagged, not redistributed; component-offset labels do not prove definitive bank-specific causes. New source extraction can be rerun from the supplied original workbooks; documentary PDF searches require the original indexed PDF archive. No source search is necessary to replicate the supplied R estimates. Editorial revision9Dec2026: the unchanged 2022Q3-2023Q2 indicator is labelled the tightening-and-adjustment window, since SBV policy cuts began in March2023; 2023Q3-2024Q4 is the later comparison window. Table1 adds descriptive statistics recomputed from the unchanged active panel. Scientific code and estimates are unchanged."
+}

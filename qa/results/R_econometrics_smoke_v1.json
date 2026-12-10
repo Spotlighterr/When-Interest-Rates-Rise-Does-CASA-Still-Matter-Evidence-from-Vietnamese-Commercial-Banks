@@ -1,0 +1,14 @@
+{
+  "checked_at_utc": "2026-12-02T18:25:02Z",
+  "status": "PASS",
+  "data_origin": "SYNTHETIC_TEST_ONLY",
+  "runtime": "R version 4.6.2 (2026-10-29 ucrt)",
+  "bank_and_quarter_FE_matches_explicit_dummy_OLS": true,
+  "coefficient_absolute_difference": 2.6645e-15,
+  "unadjusted_cluster_SE_matches_independent_sandwich": true,
+  "standard_error_absolute_difference": 9.7145e-17,
+  "Webb_bootstrap_runs": true,
+  "bootstrap_replications_for_test_only": 199,
+  "seeded_bootstrap_reproducible": true,
+  "research_findings": false
+}

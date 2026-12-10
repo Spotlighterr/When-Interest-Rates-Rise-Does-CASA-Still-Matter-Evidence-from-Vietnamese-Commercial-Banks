@@ -1,0 +1,10 @@
+{
+  "official_reports": 20,
+  "ocr_complete_reports": 20,
+  "image_verified_raw_values": 77,
+  "component_sums_pass": true,
+  "nonterm_savings_bridge_exact": true,
+  "standalone_quarter_kept_distinct": true,
+  "research_panel_unchanged": true,
+  "check_passed": true
+}

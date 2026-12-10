@@ -1,0 +1,18 @@
+{
+  "checked_at_utc": "2026-12-04T07:49:25.553335+00:00",
+  "reports": 145,
+  "raw_lines": 722,
+  "normalized_lines": 722,
+  "bank_quarters": 80,
+  "banks": 4,
+  "report_hashes_match": true,
+  "reviewed_image_hashes_match": true,
+  "raw_keys_unique": true,
+  "raw_to_normalized_values_match": true,
+  "panel_lineage_matches": true,
+  "annual_flow_not_used_as_quarter": true,
+  "unresolved_publication_lines": 459,
+  "models_ready": false,
+  "alternate_report_versions_checked": 24,
+  "panel_input": "data/processed/pilot_bank_quarter_input_v6.csv"
+}

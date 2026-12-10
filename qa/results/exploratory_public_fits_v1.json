@@ -1,0 +1,9 @@
+{
+  "real_input": true,
+  "fits_checked": 6,
+  "observations": 64,
+  "source_run": "outputs\\exploratory_public_pilot\\20261204T055635Z",
+  "max_coefficient_error": 1.597402765618483e-12,
+  "no_final_inference": true,
+  "check_passed": true
+}

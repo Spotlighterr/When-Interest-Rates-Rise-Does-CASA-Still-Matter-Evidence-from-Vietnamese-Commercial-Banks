@@ -1,0 +1,173 @@
+{
+  "source_template": "outputs\\handoff\\20261210_v1\\Consulting_1on1_template_original.pptx",
+  "source_sha256": "e5e0fc133439ecfdc741f993269795589bf2e581451849cbd9bc1fe1506399c1",
+  "output_sha256": "61e3281c0320482dcb13e421c551b2e0a64447d5f57a6885d879c8a5dba0caaa",
+  "slides": [
+    {
+      "slide": 1,
+      "source_slide": 2,
+      "source_layout": "9_Custom Layout",
+      "all_original_nonlogo_shapes_preserved": true,
+      "native_geometry_fill_line_effect_style_unchanged": true,
+      "chart_added_to_native_content_master": false,
+      "font_size_adjustments_for_text_fit": {
+        "10": 28,
+        "21": 18
+      }
+    },
+    {
+      "slide": 2,
+      "source_slide": 15,
+      "source_layout": "10_Title Only",
+      "all_original_nonlogo_shapes_preserved": true,
+      "native_geometry_fill_line_effect_style_unchanged": true,
+      "chart_added_to_native_content_master": false,
+      "font_size_adjustments_for_text_fit": {}
+    },
+    {
+      "slide": 3,
+      "source_slide": 59,
+      "source_layout": "8_Title Only",
+      "all_original_nonlogo_shapes_preserved": true,
+      "native_geometry_fill_line_effect_style_unchanged": true,
+      "chart_added_to_native_content_master": false,
+      "font_size_adjustments_for_text_fit": {}
+    },
+    {
+      "slide": 4,
+      "source_slide": 17,
+      "source_layout": "8_Title Only",
+      "all_original_nonlogo_shapes_preserved": true,
+      "native_geometry_fill_line_effect_style_unchanged": true,
+      "chart_added_to_native_content_master": false,
+      "font_size_adjustments_for_text_fit": {}
+    },
+    {
+      "slide": 5,
+      "source_slide": 17,
+      "source_layout": "8_Title Only",
+      "all_original_nonlogo_shapes_preserved": true,
+      "native_geometry_fill_line_effect_style_unchanged": true,
+      "chart_added_to_native_content_master": false,
+      "font_size_adjustments_for_text_fit": {}
+    },
+    {
+      "slide": 6,
+      "source_slide": 13,
+      "source_layout": "8_Title Only",
+      "all_original_nonlogo_shapes_preserved": true,
+      "native_geometry_fill_line_effect_style_unchanged": true,
+      "chart_added_to_native_content_master": false,
+      "font_size_adjustments_for_text_fit": {}
+    },
+    {
+      "slide": 7,
+      "source_slide": 17,
+      "source_layout": "8_Title Only",
+      "all_original_nonlogo_shapes_preserved": true,
+      "native_geometry_fill_line_effect_style_unchanged": true,
+      "chart_added_to_native_content_master": false,
+      "font_size_adjustments_for_text_fit": {}
+    },
+    {
+      "slide": 8,
+      "source_slide": 15,
+      "source_layout": "10_Title Only",
+      "all_original_nonlogo_shapes_preserved": true,
+      "native_geometry_fill_line_effect_style_unchanged": true,
+      "chart_added_to_native_content_master": false,
+      "font_size_adjustments_for_text_fit": {
+        "14": 20,
+        "10": 22,
+        "16": 22
+      }
+    },
+    {
+      "slide": 9,
+      "source_slide": null,
+      "source_layout": "8_Title Only",
+      "all_original_nonlogo_shapes_preserved": true,
+      "native_geometry_fill_line_effect_style_unchanged": true,
+      "chart_added_to_native_content_master": true,
+      "font_size_adjustments_for_text_fit": {}
+    },
+    {
+      "slide": 10,
+      "source_slide": 13,
+      "source_layout": "8_Title Only",
+      "all_original_nonlogo_shapes_preserved": true,
+      "native_geometry_fill_line_effect_style_unchanged": true,
+      "chart_added_to_native_content_master": false,
+      "font_size_adjustments_for_text_fit": {}
+    },
+    {
+      "slide": 11,
+      "source_slide": 17,
+      "source_layout": "8_Title Only",
+      "all_original_nonlogo_shapes_preserved": true,
+      "native_geometry_fill_line_effect_style_unchanged": true,
+      "chart_added_to_native_content_master": false,
+      "font_size_adjustments_for_text_fit": {}
+    },
+    {
+      "slide": 12,
+      "source_slide": 13,
+      "source_layout": "8_Title Only",
+      "all_original_nonlogo_shapes_preserved": true,
+      "native_geometry_fill_line_effect_style_unchanged": true,
+      "chart_added_to_native_content_master": false,
+      "font_size_adjustments_for_text_fit": {}
+    },
+    {
+      "slide": 13,
+      "source_slide": null,
+      "source_layout": "8_Title Only",
+      "all_original_nonlogo_shapes_preserved": true,
+      "native_geometry_fill_line_effect_style_unchanged": true,
+      "chart_added_to_native_content_master": true,
+      "font_size_adjustments_for_text_fit": {}
+    },
+    {
+      "slide": 14,
+      "source_slide": 59,
+      "source_layout": "8_Title Only",
+      "all_original_nonlogo_shapes_preserved": true,
+      "native_geometry_fill_line_effect_style_unchanged": true,
+      "chart_added_to_native_content_master": false,
+      "font_size_adjustments_for_text_fit": {}
+    },
+    {
+      "slide": 15,
+      "source_slide": 17,
+      "source_layout": "8_Title Only",
+      "all_original_nonlogo_shapes_preserved": true,
+      "native_geometry_fill_line_effect_style_unchanged": true,
+      "chart_added_to_native_content_master": false,
+      "font_size_adjustments_for_text_fit": {}
+    },
+    {
+      "slide": 16,
+      "source_slide": 15,
+      "source_layout": "10_Title Only",
+      "all_original_nonlogo_shapes_preserved": true,
+      "native_geometry_fill_line_effect_style_unchanged": true,
+      "chart_added_to_native_content_master": false,
+      "font_size_adjustments_for_text_fit": {}
+    }
+  ],
+  "slides_count": 16,
+  "rehearsal_seconds": 900,
+  "notes_language": "English",
+  "scientific_inputs": [
+    "outputs\\submission\\20261207T212648Z\\group_quarter_trends.csv",
+    "outputs\\submission\\20261207T212648Z\\event_study_coefficients.csv"
+  ],
+  "notes_followup_on_slide15": true,
+  "removed_logo_hashes": [
+    "594a4d8feedf28303e46d33bb218b9499f50fe2e441cd9c6284deb075adadd4a",
+    "7f12de2bf858dfe8434f2860de1c7509633f1b2328b391f3f63981e9f2257f2a",
+    "bc94c11c8ef4a6c2877695087e3aebec073ba65b517661b84ccc0e184ef00859",
+    "f8d0da88052b680651e8cce75fd04d327c515630f67702f8f2bbe45df8a6b5a2"
+  ],
+  "visual_inspection_pending": true
+}

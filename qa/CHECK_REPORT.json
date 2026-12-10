@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-02",
+  "package_version": "v3-audited",
+  "source_open_checks": {
+    "assignment": {
+      "pdf_opened": true,
+      "pages": 6,
+      "contains_phase2": true,
+      "contains_session_14": true
+    },
+    "teacher": {
+      "docx_opened": true,
+      "nonempty_paragraphs": 44,
+      "tables": 0,
+      "contains_CASA": true,
+      "contains_TCHE442": false,
+      "contains_TCHE422": false,
+      "contains_AI_disclosure": true
+    },
+    "latest_phase1": {
+      "docx_opened": true,
+      "nonempty_paragraphs": 61,
+      "tables": 2,
+      "contains_CASA": true,
+      "contains_TCHE442": true,
+      "contains_TCHE422": false,
+      "contains_AI_disclosure": true
+    },
+    "topic_registration": {
+      "docx_opened": true,
+      "nonempty_paragraphs": 9,
+      "tables": 0,
+      "contains_CASA": true,
+      "contains_TCHE442": true,
+      "contains_TCHE422": false,
+      "contains_AI_disclosure": false
+    },
+    "old_proofread": {
+      "docx_opened": true,
+      "nonempty_paragraphs": 61,
+      "tables": 2,
+      "contains_CASA": true,
+      "contains_TCHE442": false,
+      "contains_TCHE422": true,
+      "contains_AI_disclosure": true
+    }
+  },
+  "pilot_record_count": 6,
+  "pilot_bank_codes": [
+    "MBB",
+    "TCB",
+    "VPB"
+  ],
+  "pilot_quarter_counts": {
+    "2021Q4": 3,
+    "2022Q4": 3
+  },
+  "pilot_arithmetic": [
+    {
+      "bank": "TCB",
+      "period": "2021Q4",
+      "computed_casa_pct": 46.976953,
+      "published_csv_casa_pct": 46.97695,
+      "absolute_error_pp": 2.7663042558856432e-06
+    },
+    {
+      "bank": "TCB",
+      "period": "2022Q4",
+      "computed_casa_pct": 34.340967,
+      "published_csv_casa_pct": 34.34097,
+      "absolute_error_pp": 3.4278975320489735e-06
+    },
+    {
+      "bank": "MBB",
+      "period": "2021Q4",
+      "computed_casa_pct": 44.554092,
+      "published_csv_casa_pct": 44.55409,
+      "absolute_error_pp": 1.8296085357860647e-06
+    },
+    {
+      "bank": "MBB",
+      "period": "2022Q4",
+      "computed_casa_pct": 37.63964,
+      "published_csv_casa_pct": 37.63964,
+      "absolute_error_pp": 4.141283724834466e-07
+    },
+    {
+      "bank": "VPB",
+      "period": "2021Q4",
+      "computed_casa_pct": 21.917408,
+      "published_csv_casa_pct": 21.91741,
+      "absolute_error_pp": 2.463880264258478e-06
+    },
+    {
+      "bank": "VPB",
+      "period": "2022Q4",
+      "computed_casa_pct": 16.542646,
+      "published_csv_casa_pct": 16.54265,
+      "absolute_error_pp": 3.920268824231243e-06
+    }
+  ],
+  "pilot_arithmetic_max_error_pp": 3.920268824231243e-06,
+  "workbook_sheet_names": [
+    "README",
+    "bank_quarter_input",
+    "market_rates",
+    "expense_feasibility_queue",
+    "TCB_Q3_2022_audit",
+    "SBV_policy_changes",
+    "literature_source_log",
+    "data_dictionary",
+    "search_log",
+    "FiinPro_export_guide",
+    "candidate_bank_universe",
+    "FiinPro_indicator_map",
+    "source_inventory"
+  ],
+  "bank_quarter_sheet_has_data_rows": false,
+  "old_blank_panel_rows": 90,
+  "old_blank_panel_filled_numeric_rows": 6,
+  "stata_installed_in_archive_builder_environment": false,
+  "stata_code_bytes": 19958,
+  "sta_do_file_has_guard": true,
+  "sta_do_file_executed": false,
+  "source_documents_preserved_unchanged": true,
+  "unavailable": "No verbatim chat export; no authenticated FiinPro export; no full bank-quarter panel; no Stata execution log.",
+  "historical_archive_crc_checks": {
+    "CASA_Full_Project_2026.zip": {
+      "members": 14,
+      "crc": "PASS"
+    },
+    "CASA_Phase1_Final_Package_2026.zip": {
+      "members": 11,
+      "crc": "PASS"
+    },
+    "CASA_Phase1_Proofread_Submission.zip": {
+      "members": 5,
+      "crc": "PASS"
+    },
+    "CASA_Phase1_Refined_Submission.zip": {
+      "members": 6,
+      "crc": "PASS"
+    },
+    "CASA_Phase1_Solo_Formatting_Package.zip": {
+      "members": 4,
+      "crc": "PASS"
+    },
+    "CASA_Phase1_TCHE442_Ready_To_Submit.zip": {
+      "members": 4,
+      "crc": "PASS"
+    },
+    "CASA_Phase2_Codex_Handoff_v1.zip": {
+      "members": 7,
+      "crc": "PASS"
+    },
+    "CASA_Phase2_Codex_Handoff_v2_CONTEXT_COMPLETE.zip": {
+      "members": 17,
+      "crc": "PASS"
+    },
+    "CASA_Phase2_Workpack_v1.zip": {
+      "members": 4,
+      "crc": "PASS"
+    },
+    "CASA_Phase2_Workpack_v2.zip": {
+      "members": 5,
+      "crc": "PASS"
+    },
+    "CASA_Phase2_Workpack_v3.zip": {
+      "members": 6,
+      "crc": "PASS"
+    },
+    "CASA_Phase2_Workpack_v4.zip": {
+      "members": 6,
+      "crc": "PASS"
+    },
+    "CASA_Proposal_v3_Review_Fixes.zip": {
+      "members": 6,
+      "crc": "PASS"
+    },
+    "CASA_Proposal_v4_Submission_Package.zip": {
+      "members": 8,
+      "crc": "PASS"
+    },
+    "CASA_Proposal_v5_1_Final_Package.zip": {
+      "members": 11,
+      "crc": "PASS"
+    },
+    "CASA_Proposal_v5_Reviewed_Package.zip": {
+      "members": 10,
+      "crc": "PASS"
+    },
+    "CASA_Quarterly_Revision_v2.zip": {
+      "members": 6,
+      "crc": "PASS"
+    },
+    "CASA_Research_Kit.zip": {
+      "members": 7,
+      "crc": "PASS"
+    }
+  },
+  "number_of_historical_archives": 18,
+  "annual_legacy_TCB_rows_populated_not_independently_verified": 6,
+  "annual_legacy_other_rows_unfilled": 84,
+  "bank_quarter_input_style_only_row_excluded_from_observation_count": true
+}

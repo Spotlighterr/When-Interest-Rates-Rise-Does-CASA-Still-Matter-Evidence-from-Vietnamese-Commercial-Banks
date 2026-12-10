@@ -1,0 +1,10 @@
+{
+  "real_run": "outputs/R_analysis/20261204T055626Z/run_status.json",
+  "test_only_run": "qa/results/pipeline_fixture/20261202T182843Z/run_status.json",
+  "real_models_executed": 0,
+  "test_only_branches_executed": 11,
+  "test_only_data_kept_out_of_research_data": true,
+  "checks_passed": true,
+  "real_models_executed_field_scope": "Main gated analysis runner only",
+  "separate_real_exploratory_point_fits": 6
+}

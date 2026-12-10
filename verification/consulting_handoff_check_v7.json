@@ -1,0 +1,17 @@
+{
+  "checked_at_utc": "2026-12-10T08:14:17.971044+00:00",
+  "slides": 16,
+  "top_bar_slides": 12,
+  "sidebar_slides": 3,
+  "cover_slides": 1,
+  "notes_language": "English",
+  "rehearsal_seconds": 900,
+  "native_PowerPoint_overflow_failures": 0,
+  "original_shape_design_compared_with_source": true,
+  "displayed_main_and_quarterly_results_match_R_CSVs": true,
+  "original_template_unchanged": true,
+  "logos_removed": true,
+  "pptx_sha256": "61e3281c0320482dcb13e421c551b2e0a64447d5f57a6885d879c8a5dba0caaa",
+  "pdf_sha256": "4b317aeb01fbf1acb98a3c28673f01c7d4f6e505d627c31db8c775104312c1db",
+  "visual_inspection_pending": false
+}

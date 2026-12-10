@@ -1,0 +1,19 @@
+claim_id,claim,confidence,verification_basis,action_needed
+C01,Course TCHE442(2627-HK1)GD2.2,VERIFIED,final corrected proposal plus class screenshot,none
+C02,Teacher Phase1 accepted approx 25 of 30 provisional,VERIFIED,instructor original feedback,do not treat as final grade
+C03,Phase2 deadline Session 14,VERIFIED,original rubric,need calendar date separately if scheduling
+C04,Proposal 22 Nov extension explicitly teacher-approved,PARTIAL,class chat screenshot says Sunday that week,teacher formal acknowledgement if needed
+C05,Group2 one-person status acknowledged by teacher,UNVERIFIED,instructor explicitly requests confirmation,requires administrative confirmation
+C06,AI disclosure in teacher-reviewed copy,UNRESOLVED,teacher says absent yet saved corrected proposal contains statement,keep both versions/clarify
+C07,Year-end 6 pilot observations 3 banks,VERIFIED,source-annotated pilot csv,do not use as quarterly regression panel
+C08,Full 15-20 bank-quarter dataset exists,FALSE,workbook bank_quarter_input blank and old annual CSV 6 TCB rows only,collect source-verified panel
+C09,TCB Q3 2022 deposit interest expense 2203997 million VND,PARTIAL,prior official source audit notes 9M minus 6M,verify raw PDF and scope
+C10,TCB Q3 expense customer-only,UNVERIFIED,Note 26 no explicit split,reconcile definition
+C11,VPB Q3 2022 official report located,VERIFIED,official investor relations landing page,extract official PDF and note
+C12,MBB Q3 2022 expense verified,UNVERIFIED,annual report only in pilot queue,locate original Q3 file/note
+C13,Foundation sample 714 & Table I insured/uninsured beta values,VERIFIED,author-hosted JF PDF printed page 27-28,include exact citation
+C14,Stata 17 runs in local Codex context,UNVERIFIED,user states installed but agent has not executed,detect path then smoke test
+C15,FiinPro account accessible to Codex,UNVERIFIED,user has paid access but no connected agent session,detect lawful connection without passwords
+C16,Stata v6 executed against real bank-quarter data,FALSE,no Stata log or populated input,do not imply estimated results
+C17,Phase2 research paper completed,FALSE,only pre-analysis working docs exist,write after estimates
+C18,Old annual bank_panel CSV fully blank,FALSE,6 historical TCB annual rows contain numbers and 84 other rows blank,verify archived TCB values against official source before analytical use

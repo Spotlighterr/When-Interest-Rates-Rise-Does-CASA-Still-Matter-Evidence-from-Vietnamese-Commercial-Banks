@@ -1,0 +1,13 @@
+{
+  "input": "qa/fixtures/SYNTHETIC_decomposition_runner_v1.csv",
+  "input_md5": "5f7ec22faa525d90ab1240861ca9975d",
+  "executed": true,
+  "function_implemented": true,
+  "missing_fields": [],
+  "rows": 4,
+  "reference_period": "2022Q2",
+  "interpretation": "Accounting identity, not causal identification",
+  "eligible_rows": 4,
+  "comparisons": 2,
+  "reason": "Exact decomposition computed from eligible inputs"
+}

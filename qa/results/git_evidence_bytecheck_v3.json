@@ -1,0 +1,7 @@
+{
+  "checked_at_utc": "2026-12-03T09:32:03.306115+00:00",
+  "git_revision": "1660f115af8e569c6dee9e19ce25752c9631f124",
+  "changed_files_checked": 303,
+  "all_changed_git_blobs_match_local_bytes": true,
+  "method": "git cat-file --batch HEAD:path; compare SHA256 for every added or modified file in the ACB checkpoint"
+}

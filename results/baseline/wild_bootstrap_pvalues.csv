@@ -1,0 +1,7 @@
+model,term,p_value,draws,weights,null_imposed
+H1_cof_ttm,exp_tight,0.318031803180318,9999,Webb six-point,TRUE
+H1_cof_ttm,exp_ease,0.511351135113511,9999,Webb six-point,TRUE
+H2_reported_nonterm,exp_tight,0.423542354235424,9999,Webb six-point,TRUE
+H2_reported_nonterm,exp_ease,0.607460746074607,9999,Webb six-point,TRUE
+CASA_share,exp_tight,0.0573057305730573,9999,Webb six-point,TRUE
+CASA_share,exp_ease,0.0766076607660766,9999,Webb six-point,TRUE

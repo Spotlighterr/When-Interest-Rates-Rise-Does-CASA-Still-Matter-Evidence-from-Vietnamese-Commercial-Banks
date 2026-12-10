@@ -1,0 +1,10 @@
+{
+  "original_input": "data/processed/pilot_bank_quarter_input_v5.csv",
+  "original_input_md5": "1520aca113ce02d3c6052cfc98bd12e8",
+  "expanded_input": "data/processed/pilot_bank_quarter_input_v6.csv",
+  "expanded_input_md5": "759b8705b0e2000149f8e1a4242d05c6",
+  "prior_pilot_rows_checked": 60,
+  "all_original_pilot_fields_unchanged": true,
+  "new_acb_rows": 20,
+  "method": "Exact dictionary comparison of every prior input field after matching bank_code, year and quarter"
+}

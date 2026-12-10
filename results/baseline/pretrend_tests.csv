@@ -1,0 +1,3 @@
+outcome,statistic,p_value,df1,df2,method
+cof_ttm_pct,4.41456128160466,0.00776459126845733,5,19,Bank-clustered joint Wald; reference2022Q2; pre2021Q1-2022Q1
+log_nonterm,1.80276893625304,0.16047726724921,5,19,Bank-clustered joint Wald; reference2022Q2; pre2021Q1-2022Q1

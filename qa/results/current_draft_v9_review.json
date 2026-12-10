@@ -1,0 +1,19 @@
+{
+  "docx": "outputs/drafts/2026-12-04/Group2_Phase2_DRAFT_v9.docx",
+  "pdf": "outputs/drafts/2026-12-04/Group2_Phase2_DRAFT_v9.pdf",
+  "source_and_pdf_hashes_match": true,
+  "PDF_pages": 16,
+  "A4_all_pages": true,
+  "explicit_TNR12_text_runs": true,
+  "exploratory_rows": 6,
+  "pilot_rows": 80,
+  "all_pages_rendered": true,
+  "visually_inspected_pages": [
+    1,
+    9,
+    10,
+    16
+  ],
+  "full_final_proofread_completed": false,
+  "submission_ready": false
+}

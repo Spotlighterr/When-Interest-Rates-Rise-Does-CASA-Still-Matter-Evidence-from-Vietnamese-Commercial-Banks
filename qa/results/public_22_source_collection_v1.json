@@ -1,0 +1,16 @@
+{
+  "registry_banks": 22,
+  "target_bank_quarter_slots": 528,
+  "selected_source_links": 517,
+  "hash_verified_acquired_selected_reports": 517,
+  "missing_selected_pdfs": [],
+  "coverage_status_counts": {
+    "REPORT_FOUND_NOTE_PENDING": 517,
+    "SOURCE_SEARCH_PENDING": 11
+  },
+  "total_raw_financial_pdfs": 565,
+  "main_panel_md5_unchanged": "759b8705b0e2000149f8e1a4242d05c6",
+  "added_verified_panel_observations": 0,
+  "warning": "Report title scope/assurance and publication dates require document verification; annual flows are not Q4 flows",
+  "workbook_roundtrip_passed": true
+}

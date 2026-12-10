@@ -1,0 +1,22 @@
+{
+  "report_scope": "consolidated",
+  "scope_evidence": "REPLACE: export setting or source report proving consolidated scope",
+  "sheet": "Export",
+  "header_row": 1,
+  "encoding": "utf-8-sig",
+  "columns": {"bank_code": "Bank", "year": "Year", "quarter": "Quarter"},
+  "stocks": {
+    "demand_deposits_mn": {
+      "column": "Demand deposits",
+      "unit": "VND_million",
+      "basis": "quarter_end_stock",
+      "definition_evidence": "REPLACE: explicitly labelled demand-account balance; exclude separately disclosed nonterm savings for narrow series"
+    },
+    "customer_deposits_mn": {
+      "column": "Customer deposits",
+      "unit": "VND_million",
+      "basis": "quarter_end_stock",
+      "definition_evidence": "REPLACE: total customer deposits excluding interbank deposits"
+    }
+  }
+}

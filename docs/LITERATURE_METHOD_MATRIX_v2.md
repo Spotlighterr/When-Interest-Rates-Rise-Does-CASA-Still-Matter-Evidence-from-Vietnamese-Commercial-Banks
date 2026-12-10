@@ -1,0 +1,17 @@
+# Literature evidence matrix — checked 4 December 2026
+
+Five legitimate full-text files are archived in `literature_source_manifest_v2.csv`. Locators below identify the portions actually checked; this is not a claim that every page of all five copies has been critically reviewed. The earlier nine-item publisher/abstract register remains separate.
+
+| Study and retained version | Checked source locator | Method/measurement relevant to this project | Transfer and boundary |
+|---|---|---|---|
+| Drechsler, Savov, Schnabl & Wang (2026), author-hosted proof | PDF/printed p.3; Table I Panel B, PDF/printed p.28, visually reviewed | Structural franchise/run mechanism; insured/uninsured betas | Connect funding advantage to departing deposits. Do not equate insurance categories with CASA or estimate Vietnamese run probabilities. Proof table locators are not final-issue locators. |
+| Drechsler, Savov & Schnabl (2017), NBER revision of WP22152 | PDF pp.3–5 / manuscript pp.1–3 | Monetary-policy transmission through deposit spreads and outflows; within-bank branch comparisons across market concentration | Supports joint price/quantity motivation. Vietnamese bank-level CASA is an exposure, not observed branch-market power; the project's design cannot inherit the paper's identification. |
+| Drechsler, Savov & Schnabl (2021), published author copy | PDF p.1 / journal p.1091; PDF p.20 / journal p.1110 | Funding-franchise argument and multiple data sources for bank/branch quantities and retail rates | Funding-cost sensitivity alone does not measure total equity risk or asset-side hedging. The project does not reproduce its valuation/hedging estimates. |
+| Egan, Hortaçsu & Matvos (2017), retained March 2016 NBER conference manuscript | PDF p.1; PDF pp.19–20, Section 3 | Structural competition model; bank distress, insured/uninsured balances and product-rate data | Motivates depositor heterogeneity and service quality. No Vietnamese insured/uninsured split, CDS distress design or structural estimation is claimed. Conference-version numbers are not attributed to final AER tables. |
+| Le et al. (2023), FTU publisher copy | PDF p.1 / journal p.52; PDF pp.8–9 / journal pp.59–60, visually reviewed | Annual customer-deposit levels, profitability/liquidity/risk/rate/ownership covariates; rate variable uses interest expense divided by average total deposits | Vietnam benchmark concerns total deposits, not narrow demand balances during 2022. Its rate formula does not prove the counterparty scope of this project's expense lines. |
+
+The FTU methods section explains its choice of random effects partly by the time-invariant ownership variable. This does not make bank fixed effects unsuitable for the present question: fixed effects absorb a time-invariant ownership main effect, while the proposed time-varying exposure–regime interactions can still be estimated. That is a design distinction, not a replication or rejection of the FTU paper.
+
+The foundation Table I values have a separate retained page image: insured betas 0.216/0.108/0.332 and uninsured betas 0.332/0.372/0.571, with observations 714/714/685 across the three reported dates. They remain literature facts, not inputs or estimates for Vietnamese banks.
+
+Remaining checks: verify final published pagination wherever final-version numerical claims are used; appraise the remaining registered studies beyond abstracts; expand the synthesis only with source-supported claims. No assertion that there is no prior Vietnamese CASA research is made.

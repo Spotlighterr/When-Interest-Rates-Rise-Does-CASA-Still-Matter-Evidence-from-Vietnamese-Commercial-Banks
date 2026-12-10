@@ -1,0 +1,7 @@
+{
+  "stat": 3.2851,
+  "p": 0.0264,
+  "df1": 5,
+  "df2": 19,
+  "vcov": "Clustered (bank_code)"
+}

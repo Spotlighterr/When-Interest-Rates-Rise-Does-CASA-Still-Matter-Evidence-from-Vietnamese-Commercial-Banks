@@ -1,0 +1,20 @@
+{
+  "method": "Whitespace-separated tokens in DOCX paragraphs and table cells; generated TOC separated; no reliance on merged PDF text.",
+  "section_counts": {
+    "front": 55,
+    "contents": 102,
+    "appendix": 584,
+    "abstract_and_keywords": 199,
+    "main": 7294,
+    "main_tables": 323,
+    "disclosure": 81,
+    "references": 476,
+    "appendix_tables": 216
+  },
+  "main_including_abstract_keywords_tables_disclosure": 7897,
+  "main_plus_cover": 7952,
+  "full_document_including_TOC_references_appendices": 9330,
+  "under_8000_for_main_article": true,
+  "references_appendices_and_TOC_are_not_in_main_limit": true,
+  "main_body_changes_other_than_disclosure": 0
+}

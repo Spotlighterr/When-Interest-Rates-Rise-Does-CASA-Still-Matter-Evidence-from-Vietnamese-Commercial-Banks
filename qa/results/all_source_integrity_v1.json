@@ -1,0 +1,16 @@
+{
+  "checked_at_utc": "2026-12-02T18:38:22.091487+00:00",
+  "reports": 6,
+  "raw_lines": 49,
+  "normalized_lines": 49,
+  "bank_quarters": 6,
+  "banks": 3,
+  "report_hashes_match": true,
+  "reviewed_image_hashes_match": true,
+  "raw_keys_unique": true,
+  "raw_to_normalized_values_match": true,
+  "panel_lineage_matches": true,
+  "annual_flow_not_used_as_quarter": true,
+  "unresolved_publication_lines": 49,
+  "models_ready": false
+}
