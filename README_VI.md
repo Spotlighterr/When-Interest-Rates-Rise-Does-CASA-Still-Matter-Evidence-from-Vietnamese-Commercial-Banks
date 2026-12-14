@@ -1,5 +1,9 @@
 # Bộ nộp CASA - Vũ Đức Huy
 
+Đã chốt tên file và hướng dẫn ngày 14/12/2026. Thư mục bàn giao local chỉ giữ
+slide v2; hai slide cũ được lưu riêng. Báo cáo, disclosure, dữ liệu, tài liệu học
+và nội dung slide hiện hành không thay đổi trong lần dọn này.
+
 Bản hiện hành ngày 10/12/2026 nằm trong [deliverables/2026-12-10](deliverables/2026-12-10).
 Dùng file Thuyết trình v2: 16 slide / khoảng 15 phút, 12 trang dùng thanh tiêu đề
 phía trên, có Notes tiếng Anh. PDF báo cáo có 36 trang; tài liệu học tiếng Việt 22 trang.

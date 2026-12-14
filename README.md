@@ -4,6 +4,10 @@ Evidence from Vietnamese Commercial Banks. Individual FTU TCHE442 submission by 
 
 ## Current submission - 10 December 2026
 
+Handoff filenames and instructions were rechecked on 14 December 2026. The local
+delivery contains only presentation v2; superseded slides are archived separately.
+Report, disclosure, data, guide and current presentation contents are unchanged.
+
 - [Report PDF](<deliverables/2026-12-10/When Interest Rates Rise, Does CASA Still Matter - Evidence from Vietnamese Commercial Banks.pdf>) and [editable Word](<deliverables/2026-12-10/When Interest Rates Rise, Does CASA Still Matter - Evidence from Vietnamese Commercial Banks.docx>).
 - [Presentation v2](<deliverables/2026-12-10/When Interest Rates Rise, Does CASA Still Matter - Evidence from Vietnamese Commercial Banks - Thuyết trình v2.pptx>) and [slide PDF](<deliverables/2026-12-10/When Interest Rates Rise, Does CASA Still Matter - Evidence from Vietnamese Commercial Banks - Thuyết trình v2.pdf>).
 - [Vietnamese study guide](<deliverables/2026-12-10/When Interest Rates Rise, Does CASA Still Matter - Evidence from Vietnamese Commercial Banks - Học bài.pdf>).
