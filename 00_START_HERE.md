@@ -1,3 +1,9 @@
+# Current release: 15 December 2026
+
+Read README.md and docs/TEACHER_REVISION_20261215.md for the revised report and verified analysis. The handoff below is historical (2 December) and does not describe the current empirical state.
+
+---
+
 # CASA Phase 2 — Codex handoff v3 (audited)
 
 **Status date:** 2026-12-02. **Study owner:** Vũ Đức Huy, Group 2, individual submission, FTU, **TCHE442(2627-HK1)GD2.2**. **Instructor:** Nguyễn Đạt.

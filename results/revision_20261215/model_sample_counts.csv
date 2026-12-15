@@ -1,0 +1,17 @@
+model,family,outcome,n,banks,quarters,cluster_df,balanced,lm_fixest_max_coefficient_difference,formula,executed
+primary_NB151_three_windows,post_review_primary,log_deposit_expense,320,20,16,19,TRUE,1.99840144432528e-15,log_deposit_expense ~ E_Hike + E_Adjust + E_Later + log_avg_all_deposits |      bank + tq,TRUE
+primary_Hike_minus_Adjust,direct_contrast,log_deposit_expense,320,20,16,19,TRUE,6.66133814775094e-16,log_deposit_expense ~ E_HikeAdjust + delta_HikeAdjust + E_Later +      log_avg_all_deposits | bank + tq,TRUE
+secondary_log_nonterm,secondary,log_nonterm,320,20,16,19,TRUE,2.67841304690819e-15,log_nonterm ~ E_Hike + E_Adjust + E_Later | bank + tq,TRUE
+secondary_reported_casa_pct,secondary,reported_casa_pct,320,20,16,19,TRUE,2.80886425230165e-14,reported_casa_pct ~ E_Hike + E_Adjust + E_Later | bank + tq,TRUE
+secondary_cof_ttm_pct,secondary,cof_ttm_pct,320,20,16,19,TRUE,2.81719092498633e-15,cof_ttm_pct ~ E_Hike + E_Adjust + E_Later | bank + tq,TRUE
+secondary_expense_assets_burden,secondary,expense_assets_burden,320,20,16,19,TRUE,5.55111512312578e-15,expense_assets_burden ~ E_Hike + E_Adjust + E_Later | bank +      tq,TRUE
+robust_frozen_size,robustness,log_deposit_expense,320,20,16,19,TRUE,5.77315972805081e-15,log_deposit_expense ~ E_Hike + E_Adjust + E_Later + log_avg_all_deposits +      size_Hike + size_Adjust + size_Later | bank + tq,TRUE
+robust_state_majority,robustness,log_deposit_expense,320,20,16,19,TRUE,1.83186799063151e-15,log_deposit_expense ~ E_Hike + E_Adjust + E_Later + log_avg_all_deposits +      state_Hike + state_Adjust + state_Later | bank + tq,TRUE
+robust_size_and_state,robustness,log_deposit_expense,320,20,16,19,TRUE,2.46608289344863e-14,log_deposit_expense ~ E_Hike + E_Adjust + E_Later + log_avg_all_deposits +      size_Hike + size_Adjust + size_Later + state_Hike + state_Adjust +      state_Later | bank + tq,TRUE
+robust_exclude_state3,robustness,log_deposit_expense,272,17,16,16,TRUE,7.32747196252603e-15,log_deposit_expense ~ E_Hike + E_Adjust + E_Later + log_avg_all_deposits |      bank + tq,TRUE
+robust_exclude_eight_bankyears,robustness,log_deposit_expense,288,20,16,19,FALSE,5.32907051820075e-15,log_deposit_expense ~ E_Hike + E_Adjust + E_Later + log_avg_all_deposits |      bank + tq,TRUE
+robust_exposure2021,robustness,log_deposit_expense,320,20,16,19,TRUE,3.33066907387547e-15,log_deposit_expense ~ A_Hike + A_Adjust + A_Later + log_avg_all_deposits |      bank + tq,TRUE
+robust_lagged_controls,robustness,log_deposit_expense,319,20,16,19,FALSE,1.14463993838854e-13,log_deposit_expense ~ E_Hike + E_Adjust + E_Later + log_avg_all_deposits +      lag_log_assets + lag_ldr + lag_equity_assets | bank + tq,TRUE
+robust_balanced_exclude_flagged_banks,robustness,log_deposit_expense,256,16,16,15,TRUE,5.10702591327572e-15,log_deposit_expense ~ E_Hike + E_Adjust + E_Later + log_avg_all_deposits |      bank + tq,TRUE
+historical_preperiod_placebo_volume_controlled,historical_diagnostic,log_deposit_expense,120,20,6,19,TRUE,3.77475828372553e-14,log_deposit_expense ~ E_placebo + log_avg_all_deposits | bank +      tq,TRUE
+annual_CASA_mean_reversion_association,separate_annual_estimand,reported_casa_pct,320,20,16,19,TRUE,1.17683640610267e-14,reported_casa_pct ~ E_year2022 + E_year2023 + E_year2024 | bank +      tq,TRUE

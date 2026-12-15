@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "input_sha256_before_after": "B855CA7BEAC8497900A836EAB353C074D6FA93EF1228B1BC05AE32666B55FC99",
+  "input_rows": 480,
+  "sample_rows": 320,
+  "sample_original_fields_equal_to_input": true,
+  "unique_bank_period": true,
+  "python_dummy_OLS_vs_R_max_coefficient_difference": 6.350475700855895e-14,
+  "wild_tests": 23,
+  "draws_each": 9999,
+  "CLI_replay_comparison": {
+    "model_coefficients.csv": "identical",
+    "wild_bootstrap_pvalues.csv": "identical",
+    "pretrend_tests.csv": "identical",
+    "event_study_coefficients.csv": "identical",
+    "primary_three_window_results.csv": "identical"
+  },
+  "lagged_control_missing_row": [
+    {
+      "bank": "LPB",
+      "period": "2024Q3"
+    }
+  ]
+}

@@ -1,20 +1,13 @@
-# Bộ nộp CASA - Vũ Đức Huy
+# Bản sửa Phase 2 - Vũ Đức Huy
 
-Đã chốt tên file và hướng dẫn ngày 14/12/2026. Thư mục bàn giao local chỉ giữ
-slide v2; hai slide cũ được lưu riêng. Báo cáo, disclosure, dữ liệu, tài liệu học
-và nội dung slide hiện hành không thay đổi trong lần dọn này.
+Bản hiện hành ngày 15/12/2026 nằm trong [deliverables/2026-12-15](deliverables/2026-12-15). Đây là bài cá nhân; tác giả xác nhận không có thành viên khác cung cấp hay cùng thu thập dữ liệu.
 
-Bản hiện hành ngày 10/12/2026 nằm trong [deliverables/2026-12-10](deliverables/2026-12-10).
-Dùng file Thuyết trình v2: 16 slide / khoảng 15 phút, 12 trang dùng thanh tiêu đề
-phía trên, có Notes tiếng Anh. PDF báo cáo có 36 trang; tài liệu học tiếng Việt 22 trang.
+Đã sửa theo nhận xét của thầy: tiêu chí loại Agribank dựa trên thiếu dữ liệu, ba giai đoạn lãi suất riêng, chi phí quý làm biến kết quả chính, kiểm tra quy mô và sở hữu, loại các ngân hàng nhà nước chi phối, Holm và kiểm định trực tiếp Hike trừ Adjust. [Bảng đối chiếu nhận xét](docs/TEACHER_REVISION_20261215.md).
 
-Code nằm trong `code`, kiểm tra trong `qa`, kết quả tổng hợp trong `results`.
-Dữ liệu FiinPro có giấy phép, panel từng ngân hàng/quý, ZIP tái lập đầy đủ và
-các mẫu nội bộ gốc được giữ ở máy, không đưa vào bản công khai.
-Muốn chạy lại toàn bộ phân tích cần đầu vào được cấp quyền hợp lệ. Bản Git này
-không được mô tả là có thể tái lập toàn bộ chỉ với các file công khai.
+Báo cáo 39 trang; phần chính 7.879 từ, cộng bìa 7.934 từ. Giữ thiết kế Fin-1, khung bìa và disclosure đã duyệt. Các kết quả vẫn không cho phép kết luận nhân quả hoặc phân rã cơ cấu và tái định giá.
 
-Đã có kết quả R thực tế cho 20 ngân hàng / 320 quan sát. Bài nêu rõ giới hạn
-pretrend, phạm vi chi phí lãi, phân rã chưa xác định và kiểm soát tiền gửi doanh nghiệp.
-Chưa thực hiện nộp LMS hoặc gửi email. Xem README tiếng Anh và thư mục verification
-để đối chiếu kết quả, số từ và kiểm tra slide.
+Đã chạy R thực tế, 23 kiểm định wild bootstrap với 9.999 lần mỗi kiểm định. Chạy lại từ ZIP giải nén thành công, năm CSV chính khớp từng byte. Kết quả tổng hợp ở `results/revision_20261215`; kiểm tra ở `verification/revision_20261215`.
+
+Gói nộp riêng trên máy gồm PDF, Word, Excel và ZIP tái lập; không có slide, LaTeX hay tài liệu học. Dữ liệu FiinPro có giấy phép và panel từng ngân hàng/quý không công khai trên Git. Muốn chạy lại toàn bộ cần đầu vào được cấp quyền hợp lệ.
+
+Slide và tài liệu học ngày 10/12 được giữ làm bản cũ, chưa cập nhật kết quả mới. Chưa nộp LMS hay gửi email.

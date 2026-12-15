@@ -2,48 +2,24 @@
 
 Evidence from Vietnamese Commercial Banks. Individual FTU TCHE442 submission by Vũ Đức Huy.
 
-## Current submission - 10 December 2026
+## Current report - 15 December 2026
 
-Handoff filenames and instructions were rechecked on 14 December 2026. The local
-delivery contains only presentation v2; superseded slides are archived separately.
-Report, disclosure, data, guide and current presentation contents are unchanged.
+Revised following the instructor's Phase 2 feedback. [Report PDF](<deliverables/2026-12-15/When Interest Rates Rise, Does CASA Still Matter - Evidence from Vietnamese Commercial Banks.pdf>) and [editable Word](<deliverables/2026-12-15/When Interest Rates Rise, Does CASA Still Matter - Evidence from Vietnamese Commercial Banks.docx>).
 
-- [Report PDF](<deliverables/2026-12-10/When Interest Rates Rise, Does CASA Still Matter - Evidence from Vietnamese Commercial Banks.pdf>) and [editable Word](<deliverables/2026-12-10/When Interest Rates Rise, Does CASA Still Matter - Evidence from Vietnamese Commercial Banks.docx>).
-- [Presentation v2](<deliverables/2026-12-10/When Interest Rates Rise, Does CASA Still Matter - Evidence from Vietnamese Commercial Banks - Thuyết trình v2.pptx>) and [slide PDF](<deliverables/2026-12-10/When Interest Rates Rise, Does CASA Still Matter - Evidence from Vietnamese Commercial Banks - Thuyết trình v2.pdf>).
-- [Vietnamese study guide](<deliverables/2026-12-10/When Interest Rates Rise, Does CASA Still Matter - Evidence from Vietnamese Commercial Banks - Học bài.pdf>).
+The report has 39 pages. The main article contains 7,879 whitespace-separated words, or 7,934 including the cover; TOC, references and appendices are excluded. See [revision checks](verification/revision_20261215/report_audit.json) and [feedback response](docs/TEACHER_REVISION_20261215.md).
 
-The report has 36 pages. The main article has 7,897 whitespace-separated words,
-including abstract, main tables and disclosure; 7,952 including the cover.
-TOC, references and appendices are excluded from that limit. See `verification/article_word_count.json`.
+## Analysis and interpretation
 
-The presentation has 16 slides for approximately 15 minutes. Twelve slides use
-the original top-bar master. English speaker prompts are in PowerPoint Notes;
-enable Presenter View. Native PowerPoint rendering and text-bound checks passed.
+The main panel contains 20 commercial banks and 320 bank-quarter observations in 2021-2024, with 2020 CASA exposure. The revised analysis separates Hike (2022Q3-Q4), Adjust (2023Q1-Q2), and Later (2023Q3-2024Q4), using quarterly NB151 expense as the primary outcome. These are post-review specifications, not preregistered tests.
 
-## Findings and boundaries
-
-The estimation panel covers 20 commercial banks and 320 quarters during 2021-2024,
-with pre-event 2020 CASA exposure. Higher-CASA banks have lower descriptive cost
-levels; the main estimates do not establish smaller cost increases or stronger
-non-term balance retention. Differential pretrends and concurrent shocks prevent
-causal interpretation. Category-level realized rates are unavailable for the
-composition-versus-repricing decomposition. Corporate-deposit controls are not
-included; candidate catalog fields still require coverage and definition checks.
+The Hike coefficient is 0.043755 log points per 10-percentage-point increase in baseline CASA, with wild-bootstrap p = 0.210521. None of the three primary window coefficients rejects at 5% after Holm adjustment. Size, state-majority and sample-exclusion checks are reported. Differential pretrends and concurrent shocks prevent causal interpretation. Customer-only expense scope remains unresolved; realized category-level rates and corporate-deposit controls remain unavailable for the proposed decomposition and controls.
 
 ## Files and reproduction
 
-`code/` contains acquisition, cleaning, R analysis and document/slide-building
-programs. `qa/` contains checks. `results/` contains aggregate model outputs used
-in the report, including the reported wild-cluster bootstrap results.
-The named LaTeX source, cover and figures accompany the report.
+`code/R/14_teacher_revision_analysis_20261215.R` produces the revision results in `results/revision_20261215/`. R ran with 9,999 draws per wild-bootstrap test. The private replication archive was extracted and executed successfully; five key CSVs matched the original run byte for byte. Independent Python estimates matched the R coefficients within numerical tolerance.
 
-This public snapshot excludes licensed FiinPro exports, observation-level vendor
-panels, the private replication ZIP, original internal design decks and temporary
-files. A complete analysis rerun requires legitimately obtained inputs matching
-the scripts' schemas and local directory structure. Their exclusion is intentional;
-this repository does not claim a clean-machine rerun using public files alone.
-The original presentation templates are local inputs; the editable derivative is
-included. R ran locally; no Stata execution is claimed.
+This public snapshot excludes licensed FiinPro exports, observation-level vendor panels, the private workbook and replication ZIP, and original internal presentation templates. A complete rerun requires legitimately obtained inputs and the paths used by the scripts. The public repository alone is not a complete clean-machine reproduction package. No Stata execution is claimed.
 
-This snapshot is published on `main`. Earlier local history, including large source
-archives, remains preserved separately in the original working repository.
+The previous report, presentation and Vietnamese learning guide remain under `deliverables/2026-12-10/` as historical artifacts. The slides and guide have not been updated to the revised results. The new private submission ZIP contains exactly PDF, Word, Excel and the replication ZIP; no presentation, LaTeX or learning guide.
+
+This snapshot is published on `main`; earlier local history is preserved separately.

@@ -1,0 +1,69 @@
+{
+  "PDF_pages": 39,
+  "all_source_paragraphs_and_cells_present": true,
+  "main_word_count": 7879,
+  "main_plus_cover_words": 7934,
+  "disclosure_unchanged": true,
+  "first_figure_mentions_in_order": true,
+  "figure_caption_pages": {
+    "1": [
+      17
+    ],
+    "2": [
+      20
+    ],
+    "3": [
+      26
+    ],
+    "4": [
+      37
+    ]
+  },
+  "no_overfull_boxes": true,
+  "prohibited_workflow_text_absent": true,
+  "pdf_sha256": "e83af84e97fe768a933ae776404c23302e8b07a9396a41a5ca8c383f6a4dabd6",
+  "docx_sha256": "93fa3597f03ef3344056b86cca3a88bcad8eddbf94d59c2c2249dab5a76d5f66",
+  "visual_review_pending": false,
+  "visual_reviewed_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39
+  ],
+  "cover_border_preserved": true
+}

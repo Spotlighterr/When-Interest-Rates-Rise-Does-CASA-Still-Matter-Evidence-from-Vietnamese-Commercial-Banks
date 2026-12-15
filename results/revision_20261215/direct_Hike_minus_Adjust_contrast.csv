@@ -1,0 +1,2 @@
+term,estimate,std_error,t_value,p_value_cluster_t,model,family,outcome,n,banks,quarters,cluster_df,ci_low,ci_high,interpretation
+delta_HikeAdjust,-0.0448979353243208,0.0219955791618262,-2.04122542052642,0.0553664220624554,primary_Hike_minus_Adjust,direct_contrast,log_deposit_expense,320,20,16,19,-0.0909352116006651,0.00113934095202353,Hike coefficient minus Adjust coefficient; direct linear contrast
