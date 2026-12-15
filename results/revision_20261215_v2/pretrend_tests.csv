@@ -1,0 +1,4 @@
+outcome,statistic,p_value,df1,df2,n,banks,test
+log_deposit_expense,3.27427202074481,0.026723868121124,5,19,320,20,"Conventional bank-clustered joint Wald F, five pre-event quarters; reference 2022Q2"
+cof_ttm_pct,4.41456128160466,0.00776459126845733,5,19,320,20,"Conventional bank-clustered joint Wald F, five pre-event quarters; reference 2022Q2"
+log_nonterm,1.80276893625304,0.16047726724921,5,19,320,20,"Conventional bank-clustered joint Wald F, five pre-event quarters; reference 2022Q2"

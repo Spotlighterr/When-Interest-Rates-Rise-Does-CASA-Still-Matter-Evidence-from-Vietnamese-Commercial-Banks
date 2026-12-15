@@ -1,0 +1,12 @@
+{
+  "document": "outputs\\revision\\20261215_report_v8\\When Interest Rates Rise, Does CASA Still Matter - Evidence from Vietnamese Commercial Banks.docx",
+  "main_words_including_abstract_tables_disclosure": 6958,
+  "main_plus_cover_words": 7013,
+  "full_words_excluding_cover_and_TOC": 8762,
+  "figure_count": 4,
+  "table_count": 10,
+  "old_report_sha256": "0cbaf57bb4082224d36b22a1e1cfd60a07d3a37e623542dcd3898930fae8b372",
+  "disclosure_unchanged": true,
+  "scatter_correlation": -0.012818770978800844,
+  "input_R_results": "outputs\\revision\\20261215_analysis_v2"
+}

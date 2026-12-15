@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "return_code": 0,
+  "candidate_zip_sha256": "453957b5b56d36c47c24838db24d99198f45cdc5c7cc05203bee7726abad1764",
+  "elapsed_seconds": 8.519210899999962,
+  "input_sha256_before_after": "b855ca7beac8497900a836eab353c074d6fa93ef1228b1bc05ae32666b55fc99",
+  "comparison": {
+    "model_coefficients.csv": {
+      "status": "BYTE_IDENTICAL",
+      "sha256": "e4d9064d1a9990eebbc8f6cc570fe22e1051853932ed32be6dc522eacbaacec5"
+    },
+    "wild_bootstrap_pvalues.csv": {
+      "status": "BYTE_IDENTICAL",
+      "sha256": "732fa90dd4bb9b8e27a7629c1a6a49d3595587ef0d5bc48d6b5799c65c0e1f14"
+    },
+    "pretrend_tests.csv": {
+      "status": "BYTE_IDENTICAL",
+      "sha256": "6578013a90a03042962c4599162342113107dc427235018957dd786efc5fbf4a"
+    },
+    "event_study_coefficients.csv": {
+      "status": "BYTE_IDENTICAL",
+      "sha256": "de7777a88f9e6f438398a7be71f8271a20d8a315aa8107d2892d0df992708a43"
+    },
+    "primary_three_window_results.csv": {
+      "status": "BYTE_IDENTICAL",
+      "sha256": "618a9154202319800c8a070503bb635ddc738a453773781dd4a6b302b622dcc6"
+    },
+    "preperiod_placebo.csv": {
+      "status": "BYTE_IDENTICAL",
+      "sha256": "92c1a0751c5d7235ce2ac6d04b94c493ab46b9c78a63df2363c56cf9764a5d31"
+    },
+    "robustness_all_windows.csv": {
+      "status": "BYTE_IDENTICAL",
+      "sha256": "47ad8d3053472bd1dad8de72a712b776677df97f3fc968fbc525fb0f9dbb1e17"
+    },
+    "robustness_control_interactions.csv": {
+      "status": "BYTE_IDENTICAL",
+      "sha256": "43ea9d4834c4d7b80415012fc426eefe792bb1f1d9877fb63a2aa8ba1e59d82f"
+    }
+  },
+  "local_library_via_environment_only": true,
+  "independent_of_R09_archive": true,
+  "command_arguments": [
+    "code/R/15_casa_analysis_20261215.R",
+    "9999",
+    "outputs/replay"
+  ]
+}

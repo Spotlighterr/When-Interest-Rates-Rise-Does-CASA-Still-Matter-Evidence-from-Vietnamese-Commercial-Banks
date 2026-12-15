@@ -1,0 +1,4 @@
+term,estimate,std_error,t_value,p_value_cluster_t,model,family,outcome,n,banks,quarters,cluster_df,ci_low,ci_high
+E_year2022,0.595518073182595,0.484188146382437,1.22993112828546,0.233735314599844,annual_CASA_mean_reversion_association,separate_annual_estimand,reported_casa_pct,320,20,16,19,-0.417899364055217,1.60893551042041
+E_year2023,-1.66121741675863,0.78359414897774,-2.11999721912909,0.0473960068397749,annual_CASA_mean_reversion_association,separate_annual_estimand,reported_casa_pct,320,20,16,19,-3.30129881946265,-0.0211360140546149
+E_year2024,-1.21873916912159,0.783116002151768,-1.55626901477286,0.136144425977905,annual_CASA_mean_reversion_association,separate_annual_estimand,reported_casa_pct,320,20,16,19,-2.85781979901731,0.420341460774129
